@@ -5,10 +5,11 @@
 //  Created by 옥가온 on 1/16/26.
 //
 
-#include <iostream>
+#include "app.h"
 
-int main(int argc, const char * argv[]) {
-    // insert code here...
-    std::cout << "Hello, World!\n";
-    return EXIT_SUCCESS;
+int main() {
+    App app;
+    app.execute();
+    
+    return 0;
 }
